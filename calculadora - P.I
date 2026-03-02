@@ -130,7 +130,7 @@ div_alert.innerHTML = "";
 
                 if(pop_media_esp < pop_min_total){
                     
-                    div_alert.innerHTML += `<h2 style="color: blue;">🚨 ALERTA, a média da população de abelhas em uma caixa está em torno de ${pop_media_esp.toFixed(0)} que é abaixo do esperado.</h2>
+                    div_alert.innerHTML += `<br><h2 style="color: blue;">🚨 ALERTA, a média da população de abelhas em uma caixa está em torno de ${pop_media_esp.toFixed(0)} que é abaixo do esperado.</br></h2>
                                             <br><h3>A perda de mel é ${perdamel} KG.</br></h3>
                                             <br><h3>A receita é de R$ ${receita}.</br></h3>
                                             <br><h3>A perda total é de R$ ${perdatotal}.</br></h3>
@@ -146,7 +146,7 @@ div_alert.innerHTML = "";
 
                 if(pop_media_esp > pop_max_total){
                     
-                    div_alert.innerHTML += `<h2 style="color: red;">🚨 ALERTA, a média da população de abelhas em uma caixa está em torno de ${pop_media_esp.toFixed(0)} que é acima do esperado.</h2>
+                    div_alert.innerHTML += `<br><h2 style="color: red;">🚨 ALERTA, a média da população de abelhas em uma caixa está em torno de ${pop_media_esp.toFixed(0)} que é acima do esperado.</br></h2>
                                             <br><h3>A perda de mel é ${perdamel} KG.</br></h3>
                                             <br><h3>A receita é de R$ ${receita}.</br></h3>
                                             <br><h3>A perda total é de R$ ${perdatotal}.</br></h3>
