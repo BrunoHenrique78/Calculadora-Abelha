@@ -1,0 +1,62 @@
+create database projeto;
+
+use projeto;
+
+create table Cliente (
+					   Id_cliente int primary key auto_increment,
+					   Nome varchar (150) not null,
+                       Email varchar (100) not null unique,
+                       Senha varchar (30) not null,
+                       Telefone varchar (16) not null unique,
+                      
+                       Idade int not null,
+							constraint chk_idade check (idade >= 18)
+																				);
+                      
+create table Endereco (
+					    Id_endereco int primary key auto_increment,
+                        Rua varchar (100) not null,
+                        Numero varchar (10) not null,
+                        Complemento varchar (50) not null,
+                        Bairro varchar (50) not null,
+                        Cidade varchar (50) not null,
+                        Estado varchar (20) not null,
+                        CEP varchar (9) not null
+						
+																							);
+                        
+create table Caixa (
+					    Id_caixa int primary key auto_increment,
+                        Quantidade_quadros_em_uma_caixa int not null,
+                        Data_instalacao date not null,
+                        Observacao varchar (200)
+                        
+                        
+																							);
+
+insert into Cliente (Nome, Email, Senha, Telefone, Idade)
+			  values('Bruno Henrique', 'bruno@email.com', 'fskrg0798', '+55 11 987654321', 19),
+					('Ana Silva', 'ana@email.com', 'hjrfvgs364', '11991234567', 22),
+					('Carlos Souza', 'carlos@email.com', 'gjeihm6903', '11999887766', 35),
+					('Mariana Lima', 'mariana@email.com', '68486gndxd', '11995554433', 28),
+					('João Pedro', 'joao@email.com', 'gnj69fjn3', '11993332211', 40);
+                    
+insert into Endereco (Rua, Numero, Complemento, Bairro, Cidade, Estado, CEP)
+			   values('Rua das Flores', '123', 'Casa', 'Centro', 'São Paulo', 'SP', '01001-000'),
+					 ('Av Paulista', '1000', 'Apto 12', 'Bela Vista', 'São Paulo', 'SP', '01310-100'),
+					 ('Rua A', '45B', 'Fundos', 'Jardim Brasil', 'Campinas', 'SP', '13010-000'),
+					 ('Rua B', '200', 'Casa', 'Centro', 'Santos', 'SP', '11010-000'),
+					 ('Rua C', 'S/N', 'Chácara', 'Zona Rural', 'Sorocaba', 'SP', '18000-000');
+                    
+insert into Caixa (Quantidade_quadros_em_uma_caixa, Data_instalacao, Observacao)
+		   values (8, '2024-01-10', 'Caixa nova instalada'),
+				  (10, '2023-11-05', 'Produção alta'),
+				  (7, '2024-02-20', 'Em observação'),
+				  (9, '2023-12-15', 'Manutenção recente'),
+				  (6, '2024-03-01', 'Caixa substituída');
+                  
+select *from Cliente;
+
+select *from Endereco;
+
+select *from Caixa;
